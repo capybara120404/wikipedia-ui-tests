@@ -1,0 +1,11 @@
+target/
+node_modules/
+.idea/
+.vscode/
+*.iml
+*.log
+*.apk
+local.properties
+.DS_Store
+*.sh
+*.txt

@@ -1,0 +1,11 @@
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="WebSuite" verbose="1">
+    <test name="WebTests">
+        <classes>
+            <class name="tests.web.HomePageTest"/>
+            <class name="tests.web.SearchTest"/>
+            <class name="tests.web.ArticleTest"/>
+            <class name="tests.web.NavigationTest"/>
+        </classes>
+    </test>
+</suite>
